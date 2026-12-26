@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project — SAEED. / SSK.LAB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@dawod/thmanyah-font-web/index.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="project">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark">
+        <span><span data-i18n="heroTitle">SAEED</span><span class="accent-dot">.</span></span>
+        <span class="brand-sub">SSK.LAB · UAE</span>
+      </a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="work.html" class="nav-link is-active">
+            <span class="nav-link-index">01 /</span>
+            <span class="nav-link-label"><span data-i18n="navWork">Work</span><span class="nav-arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a href="about.html" class="nav-link">
+            <span class="nav-link-index">02 /</span>
+            <span class="nav-link-label"><span data-i18n="navAbout">About</span><span class="nav-arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a href="contact.html" class="nav-link">
+            <span class="nav-link-index">03 /</span>
+            <span class="nav-link-label"><span data-i18n="navContact">Contact</span><span class="nav-arrow" aria-hidden="true">↗</span></span>
+          </a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="ar">عربي</button>
+        </div>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+          <span data-i18n="navMenu">Menu</span><span aria-hidden="true">+</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-nav-list">
+        <a href="work.html" class="mobile-nav-item"><span><span class="mono">01</span><span data-i18n="navWork">Work</span></span><span aria-hidden="true">↗</span></a>
+        <a href="about.html" class="mobile-nav-item"><span><span class="mono">02</span><span data-i18n="navAbout">About</span></span><span aria-hidden="true">↗</span></a>
+        <a href="contact.html" class="mobile-nav-item"><span><span class="mono">03</span><span data-i18n="navContact">Contact</span></span><span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="detail-topbar">
+          <span class="section-tag" data-i18n="detailProjectTag">[ 01 ]  /  PROJECT</span>
+          <a href="work.html" class="register-link" data-i18n="backToWork">← Back to Work</a>
+        </div>
+
+        <div id="detail-header" class="detail-header-grid"></div>
+        <div id="detail-hero" class="detail-hero-media"></div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="detailOverviewTag">[ 02 ]  /  OVERVIEW</span>
+          <span class="section-meta-right">BRIEF</span>
+        </div>
+
+        <div id="detail-overview" class="overview-grid"></div>
+      </div>
+    </section>
+
+    <section id="detail-prototype" class="section-block" style="display:none;"></section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="detailCloserTag">[ 03 ]  /  A CLOSER LOOK</span>
+          <span class="section-meta-right bidi-iso" dir="ltr">01—03</span>
+        </div>
+
+        <h2 class="display section-heading"><span data-i18n="detailHighlightsHeading">KEY PILLARS</span><span class="accent-dot">.</span></h2>
+        <div id="detail-highlights" class="highlights-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="detailNextTag">[ 04 ]  /  MORE WORK</span>
+          <span class="section-meta-right">ARCHIVE</span>
+        </div>
+
+        <a id="detail-next" href="work.html" class="next-project-strip project-trigger"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-index-bar">
+        <span class="section-tag" data-i18n="siteIndex">SITE INDEX / 01—03</span>
+        <div class="footer-links">
+          <a href="index.html" class="register-link"><span>Home</span><span class="arrow-swap" aria-hidden="true"><span class="arr-out">↗</span><span class="arr-in">↗</span></span></a>
+          <a href="work.html" class="register-link"><span data-i18n="navWork">Work</span><span class="arrow-swap" aria-hidden="true"><span class="arr-out">↗</span><span class="arr-in">↗</span></span></a>
+          <a href="about.html" class="register-link"><span data-i18n="navAbout">About</span><span class="arrow-swap" aria-hidden="true"><span class="arr-out">↗</span><span class="arr-in">↗</span></span></a>
+          <a href="contact.html" class="register-link"><span data-i18n="navContact">Contact</span><span class="arrow-swap" aria-hidden="true"><span class="arr-out">↗</span><span class="arr-in">↗</span></span></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-mega-band">
+      <div class="container footer-mega-inner">
+        <div class="footer-mega-word" aria-hidden="true"><span data-i18n="heroTitle">SAEED</span><span class="accent-dot">.</span></div>
+        <div class="footer-bottom-meta">
+          <span>© 2026 — SSK.LAB / Saeed Alkaabi (v.1 — 2026)</span>
+          <span data-i18n="heroLoc">UAE</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
