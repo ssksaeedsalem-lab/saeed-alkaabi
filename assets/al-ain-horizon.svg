@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5F0E9"/>
+      <stop offset="100%" stop-color="#EBE4D9"/>
+    </linearGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#001E25" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" fill="url(#sky)"/>
+  <rect width="1200" height="280" fill="url(#dots)"/>
+
+  <!-- Subtle architectural horizon guides -->
+  <g stroke="#001E25" stroke-opacity="0.12" stroke-width="1">
+    <line x1="0" y1="228" x2="1200" y2="228"/>
+    <line x1="600" y1="0" x2="600" y2="280" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- Rising sun (vermilion editorial circle) -->
+  <circle cx="940" cy="96" r="44" fill="#E63A3F" opacity="0.92"/>
+
+  <!-- Jebel Hafeet sculptural mountain ridge -->
+  <path d="M 480 228 L 620 156 L 745 102 L 855 68 L 930 92 L 1030 132 L 1125 186 L 1200 228 Z" fill="#001E25" opacity="0.92"/>
+  <path d="M 695 228 L 820 126 L 855 68 L 930 92 L 990 156 L 1065 228 Z" fill="#09303A" opacity="0.72"/>
+  <path d="M 745 102 L 855 68 L 820 126 Z" fill="#F5F0E9" opacity="0.18"/>
+
+  <!-- Green Mubazzarah foothills -->
+  <path d="M 0 228 Q 160 192 310 210 Q 470 176 640 202 Q 820 184 1020 212 Q 1120 200 1200 228 Z" fill="#00732F"/>
+  <path d="M 0 228 Q 220 206 430 222 Q 660 198 920 224 Q 1080 214 1200 228 Z" fill="#005924"/>
+
+  <!-- Minimalist Al Ain Oasis palm silhouettes -->
+  <g stroke="#001E25" stroke-width="2.5" fill="none">
+    <!-- Palm 1 -->
+    <path d="M 140 228 Q 146 186 152 156"/>
+    <path d="M 152 156 Q 126 142 108 156 M 152 156 Q 134 126 118 128 M 152 156 Q 158 120 174 122 M 152 156 Q 178 136 196 152 M 152 156 Q 176 156 188 172" stroke-width="2"/>
+    <!-- Palm 2 -->
+    <path d="M 225 228 Q 220 196 218 174"/>
+    <path d="M 218 174 Q 196 160 180 172 M 218 174 Q 204 148 192 152 M 218 174 Q 224 146 240 148 M 218 174 Q 242 158 258 174" stroke-width="1.8"/>
+    <!-- Palm 3 -->
+    <path d="M 310 228 Q 316 188 322 162"/>
+    <path d="M 322 162 Q 298 148 282 162 M 322 162 Q 306 132 294 136 M 322 162 Q 332 132 346 136 M 322 162 Q 346 146 362 162" stroke-width="1.8"/>
+  </g>
+
+  <!-- UAE Flag 4-color editorial ground strip -->
+  <rect x="0" y="228" width="1200" height="52" fill="#001E25"/>
+  <rect x="0" y="228" width="300" height="6" fill="#E63A3F"/>
+  <rect x="300" y="228" width="300" height="6" fill="#00732F"/>
+  <rect x="600" y="228" width="300" height="6" fill="#FFFFFF"/>
+  <rect x="900" y="228" width="300" height="6" fill="#001E25"/>
+
+  <!-- Subtle crisp white corner crop marks -->
+  <g stroke="#001E25" stroke-opacity="0.45" stroke-width="1">
+    <path d="M 18 32 V 18 H 32"/><path d="M 1168 18 H 1182 V 32"/>
+  </g>
+</svg>

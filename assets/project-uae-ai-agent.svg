@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <radialGradient id="cobaltGlow" cx="62%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#1742E8"/>
+      <stop offset="48%" stop-color="#0721A1"/>
+      <stop offset="85%" stop-color="#03124F"/>
+      <stop offset="100%" stop-color="#001624"/>
+    </radialGradient>
+    <radialGradient id="limeAura" cx="55%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#CCF238" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#1E5FFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#001E25" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chromeA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="16%" stop-color="#A8C1FF"/>
+      <stop offset="32%" stop-color="#061233"/>
+      <stop offset="48%" stop-color="#CCF238"/>
+      <stop offset="62%" stop-color="#F5F0E9"/>
+      <stop offset="78%" stop-color="#0B224D"/>
+      <stop offset="100%" stop-color="#DCE8FF"/>
+    </linearGradient>
+    <linearGradient id="chromeB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5F0E9"/>
+      <stop offset="22%" stop-color="#0A1A42"/>
+      <stop offset="40%" stop-color="#7EA6FF"/>
+      <stop offset="56%" stop-color="#FFFFFF"/>
+      <stop offset="74%" stop-color="#102938"/>
+      <stop offset="88%" stop-color="#CCF238"/>
+      <stop offset="100%" stop-color="#04112E"/>
+    </linearGradient>
+    <linearGradient id="chromeCore" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="28%" stop-color="#B9D0FF"/>
+      <stop offset="52%" stop-color="#001E25"/>
+      <stop offset="76%" stop-color="#CCF238"/>
+      <stop offset="100%" stop-color="#F5F0E9"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="microGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#F5F0E9" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#cobaltGlow)"/>
+  <rect width="1200" height="800" fill="url(#limeAura)"/>
+  <rect width="1200" height="800" fill="url(#microGrid)"/>
+  <g fill="none" stroke="#F5F0E9" stroke-opacity="0.16" stroke-width="1">
+    <circle cx="710" cy="390" r="290"/>
+    <circle cx="710" cy="390" r="220" stroke-dasharray="6 10"/>
+    <circle cx="710" cy="390" r="145"/>
+    <line x1="710" y1="60" x2="710" y2="720"/>
+    <line x1="360" y1="390" x2="1080" y2="390"/>
+  </g>
+  <path d="M 420 790 C 560 540, 930 580, 1020 330 C 1090 130, 810 40, 620 190 C 460 320, 460 500, 740 530 C 980 556, 1140 650, 1180 790" fill="none" stroke="#000E26" stroke-width="96" stroke-linecap="round" opacity="0.52"/>
+  <path d="M 390 800 C 540 500, 970 570, 1020 300 C 1065 65, 760 25, 580 185 C 425 320, 480 485, 745 505 C 970 520, 1110 620, 1190 800" fill="none" stroke="url(#chromeA)" stroke-width="76" stroke-linecap="round"/>
+  <path d="M 412 785 C 555 510, 955 568, 1005 310 C 1046 100, 770 50, 600 198 C 462 320, 505 462, 740 482" fill="none" stroke="#CCF238" stroke-width="6" stroke-linecap="round" opacity="0.88" filter="url(#softGlow)"/>
+  <path d="M 520 -20 C 500 220, 930 220, 960 440 C 988 640, 660 715, 520 550 C 390 398, 560 190, 860 140 C 1030 112, 1130 90, 1210 40" fill="none" stroke="url(#chromeB)" stroke-width="62" stroke-linecap="round"/>
+  <path d="M 538 -10 C 520 205, 922 215, 948 430 C 972 622, 675 685, 540 538" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+  <g transform="translate(710,390)">
+    <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" fill="#001624" stroke="#F5F0E9" stroke-width="2" opacity="0.92"/>
+    <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="url(#chromeCore)"/>
+    <circle cx="0" cy="0" r="14" fill="#CCF238" filter="url(#softGlow)"/>
+    <circle cx="0" cy="0" r="6" fill="#001E25"/>
+    <circle cx="155" cy="-145" r="9" fill="#F5F0E9"/>
+    <circle cx="-175" cy="80" r="7" fill="#CCF238"/>
+    <circle cx="195" cy="115" r="6" fill="#E63A3F"/>
+    <line x1="56" y1="-56" x2="155" y2="-145" stroke="#F5F0E9" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="-58" y1="28" x2="-175" y2="80" stroke="#CCF238" stroke-opacity="0.5" stroke-width="1"/>
+  </g>
+  <g transform="translate(64,132)" fill="none" stroke="#F5F0E9" stroke-opacity="0.72" stroke-width="1.6">
+    <circle cx="16" cy="16" r="15"/><circle cx="38" cy="16" r="15"/><circle cx="60" cy="16" r="15"/>
+  </g>
+</svg>

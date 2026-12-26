@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="deskGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2ECE4"/><stop offset="55%" stop-color="#E6DFD5"/><stop offset="100%" stop-color="#D7CEC2"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#072129"/><stop offset="100%" stop-color="#00151A"/>
+    </linearGradient>
+    <linearGradient id="bookCover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C3039"/><stop offset="100%" stop-color="#001920"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="14" dy="22" stdDeviation="20" flood-color="#001E25" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#deskGrad)"/>
+  <polygon points="0,0 560,0 240,800 0,800" fill="#FFFDF9" opacity="0.34"/>
+  <g stroke="#001E25" stroke-opacity="0.09" stroke-width="1">
+    <line x1="88" y1="0" x2="88" y2="800"/><line x1="1112" y1="0" x2="1112" y2="800"/>
+    <line x1="0" y1="92" x2="1200" y2="92"/><line x1="0" y1="708" x2="1200" y2="708"/>
+  </g>
+  <g transform="translate(120,164)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="290" height="470" fill="url(#bookCover)"/>
+    <rect x="0" y="0" width="22" height="470" fill="#001116"/>
+    <line x1="22" y1="0" x2="22" y2="470" stroke="#F5F0E9" stroke-opacity="0.18" stroke-width="1"/>
+    <rect x="52" y="54" width="186" height="1" fill="#F5F0E9" opacity="0.45"/>
+    <rect x="52" y="72" width="112" height="14" fill="#F5F0E9" opacity="0.9"/>
+    <rect x="52" y="96" width="64" height="6" fill="#E63A3F"/>
+    <g transform="translate(145,258)">
+      <rect x="-56" y="-56" width="112" height="112" fill="none" stroke="#F5F0E9" stroke-opacity="0.35" stroke-width="1.5"/>
+      <rect x="-32" y="-32" width="28" height="28" fill="#F5F0E9" opacity="0.9"/>
+      <rect x="4" y="-32" width="28" height="64" fill="#F5F0E9" opacity="0.18"/>
+      <rect x="-32" y="4" width="28" height="28" fill="#E63A3F"/>
+    </g>
+    <rect x="52" y="410" width="186" height="1" fill="#F5F0E9" opacity="0.3"/>
+  </g>
+  <g transform="translate(466,142)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="614" height="398" fill="#001419"/>
+    <rect x="14" y="14" width="586" height="370" fill="url(#screenGrad)"/>
+    <rect x="26" y="26" width="562" height="22" fill="#0A2D36"/>
+    <rect x="34" y="33" width="8" height="8" fill="#E63A3F"/>
+    <rect x="48" y="33" width="26" height="8" fill="#F5F0E9" opacity="0.8"/>
+    <rect x="26" y="60" width="332" height="310" fill="#04191F" stroke="#F5F0E9" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="44" y="84" width="128" height="7" fill="#E63A3F"/>
+    <rect x="44" y="106" width="224" height="5" fill="#F5F0E9" opacity="0.72"/>
+    <rect x="64" y="124" width="192" height="5" fill="#F5F0E9" opacity="0.4"/>
+    <rect x="44" y="168" width="96" height="5" fill="#CCF238" opacity="0.85"/>
+    <rect x="64" y="186" width="230" height="5" fill="#F5F0E9" opacity="0.52"/>
+    <rect x="44" y="328" width="10" height="16" fill="#E63A3F"/>
+    <rect x="372" y="60" width="216" height="148" fill="#04191F" stroke="#F5F0E9" stroke-opacity="0.22" stroke-width="1"/>
+    <g transform="translate(396,178)">
+      <rect x="0" y="-42" width="16" height="42" fill="#F5F0E9" opacity="0.28"/>
+      <rect x="24" y="-68" width="16" height="68" fill="#F5F0E9" opacity="0.48"/>
+      <rect x="48" y="-54" width="16" height="54" fill="#F5F0E9" opacity="0.36"/>
+      <rect x="72" y="-88" width="16" height="88" fill="#E63A3F"/>
+      <rect x="96" y="-62" width="16" height="62" fill="#F5F0E9" opacity="0.65"/>
+      <rect x="120" y="-96" width="16" height="96" fill="#F5F0E9" opacity="0.88"/>
+      <rect x="144" y="-74" width="16" height="74" fill="#F5F0E9" opacity="0.42"/>
+    </g>
+    <rect x="372" y="222" width="216" height="148" fill="#04191F" stroke="#F5F0E9" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="480" cy="296" r="40" fill="none" stroke="#F5F0E9" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M 480 256 A 40 40 0 0 1 519 306" fill="none" stroke="#E63A3F" stroke-width="5"/>
+    <circle cx="480" cy="296" r="6" fill="#F5F0E9"/>
+    <rect x="266" y="398" width="82" height="50" fill="#0A242B"/>
+    <rect x="184" y="446" width="246" height="10" fill="#001419"/>
+  </g>
+  <g transform="translate(520,626)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="500" height="62" fill="#001920"/>
+    <g fill="#12323A">
+      <rect x="18" y="14" width="26" height="14"/><rect x="52" y="14" width="26" height="14"/><rect x="86" y="14" width="26" height="14"/>
+      <rect x="120" y="14" width="26" height="14"/><rect x="154" y="14" width="26" height="14"/><rect x="188" y="14" width="26" height="14"/>
+      <rect x="222" y="14" width="26" height="14"/><rect x="256" y="14" width="26" height="14"/><rect x="290" y="14" width="26" height="14"/>
+      <rect x="324" y="14" width="26" height="14"/><rect x="358" y="14" width="26" height="14"/><rect x="392" y="14" width="26" height="14"/>
+      <rect x="426" y="14" width="54" height="14" fill="#E63A3F"/>
+      <rect x="18" y="36" width="60" height="12"/><rect x="132" y="36" width="194" height="12" fill="#F5F0E9" opacity="0.24"/>
+      <rect x="386" y="36" width="94" height="12"/>
+    </g>
+  </g>
+</svg>
